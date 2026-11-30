@@ -1,0 +1,308 @@
+Repository,ProjectPath,PackageManager,InstallStatus,BuildStatus,ExecutionStatus,TimeSeconds
+076923-python-image-preview,dataset/076923-python-image-preview,npm,Reused,Failed,Failed,2.85
+42Crunch-vscode-openapi,dataset/42Crunch-vscode-openapi,npm,Reused,Failed,Failed,20.78
+AlexCovizzi-vscode-sqlite,dataset/AlexCovizzi-vscode-sqlite,npm,Reused,Failed,Partial,6.74
+Azure-bicep,dataset/Azure-bicep/src/vscode-bicep,npm,Passed,Failed,No test script,37.64
+Azure-vscode-azureterraform,dataset/Azure-vscode-azureterraform,npm,Reused,Passed,Passed,13.13
+BeardedBear-bearded-theme,dataset/BeardedBear-bearded-theme,yarn,Passed,Passed,No test script,32.04
+Binaryify-OneDark-Pro,dataset/Binaryify-OneDark-Pro,yarn,Passed,Passed,No test script,31.05
+Borvik-vscode-postgres,dataset/Borvik-vscode-postgres,npm,Passed,Passed,No test script,7.83
+Chakroun-Anas-turbo-console-log,dataset/Chakroun-Anas-turbo-console-log,npm,Passed,Failed,Failed,6.24
+ChristianKohler-NpmIntellisense,dataset/ChristianKohler-NpmIntellisense,npm,Passed,Passed,Passed,96.49
+ChristianKohler-PathIntellisense,dataset/ChristianKohler-PathIntellisense,npm,Passed,Passed,Passed,94.89
+CodeZombieCH-vscode-gitignore,dataset/CodeZombieCH-vscode-gitignore,npm,Passed,Passed,Failed,76.87
+CoenraadS-Bracket-Pair-Colorizer-2,dataset/CoenraadS-Bracket-Pair-Colorizer-2,npm,Passed,Passed,No test script,6.58
+Dart-Code-Dart-Code,dataset/Dart-Code-Dart-Code,npm,Passed,Passed,Timeout,201.9
+Dart-Code-Flutter,dataset/Dart-Code-Flutter,npm,Passed,Passed,No test script,6.48
+DonJayamanne-gitHistoryVSCode,dataset/DonJayamanne-gitHistoryVSCode,npm,Passed,Failed,Passed,104.61
+DonJayamanne-javaVSCode,dataset/DonJayamanne-javaVSCode,npm,Passed,Failed,Failed,81.28
+DonJayamanne-jquerysnippets,dataset/DonJayamanne-jquerysnippets,npm,Passed,Passed,No test script,9.18
+DonJayamanne-vscode-python-manager,dataset/DonJayamanne-vscode-python-manager,npm,Failed,Skipped,Skipped,0.98
+DotJoshJohnson-vscode-xml,dataset/DotJoshJohnson-vscode-xml,npm,Passed,Failed,Failed,15.6
+EmersonGarrido-bracket-pair-dlw,dataset/EmersonGarrido-bracket-pair-dlw,yarn,Passed,Passed,Passed,107.16
+FallenMax-mithril-emmet,dataset/FallenMax-mithril-emmet,yarn,Failed,Skipped,Skipped,1.74
+HarshdeepGupta-live-html-preview,dataset/HarshdeepGupta-live-html-preview,npm,Passed,Failed,No test script,9.28
+Huachao-vscode-restclient,dataset/Huachao-vscode-restclient,npm,Failed,Skipped,Skipped,1.33
+IHunte-Laravel-Blade-Wrapper,dataset/IHunte-Laravel-Blade-Wrapper,npm,Passed,Passed,Passed,100.79
+JohnstonCode-svn-scm,dataset/JohnstonCode-svn-scm,yarn,Passed,Failed,Failed,31.47
+KnisterPeter-vscode-github,dataset/KnisterPeter-vscode-github,yarn,Passed,Passed,Passed,112.91
+LeetCode-OpenSource-vscode-leetcode,dataset/LeetCode-OpenSource-vscode-leetcode,npm,Failed,Skipped,Skipped,73.09
+Lonefy-vscode-JS-CSS-HTML-formatter,dataset/Lonefy-vscode-JS-CSS-HTML-formatter,npm,Passed,Failed,No test script,6.54
+Marus-cortex-debug,dataset/Marus-cortex-debug,npm,Passed,Passed,No test script,23.24
+Microsoft-azure-pipelines-vscode,dataset/Microsoft-azure-pipelines-vscode,npm,Passed,Passed,Timeout,222.1
+Microsoft-azuredatastudio,dataset/Microsoft-azuredatastudio,yarn,Passed,Failed,Passed,75.02
+Microsoft-vscode-azureappservice,dataset/Microsoft-vscode-azureappservice,npm,Passed,Passed,Timeout,197.76
+Microsoft-vscode-azurearmtools,dataset/Microsoft-vscode-azurearmtools,npm,Passed,Passed,Timeout,203.91
+Microsoft-vscode-azurecli,dataset/Microsoft-vscode-azurecli,npm,Passed,Passed,No test script,3.26
+Microsoft-vscode-azurefunctions,dataset/Microsoft-vscode-azurefunctions,npm,Passed,Passed,Timeout,208.86
+Microsoft-vscode-azureresourcegroups,dataset/Microsoft-vscode-azureresourcegroups,npm,Passed,Passed,Failed,106.8
+Microsoft-vscode-azurestaticwebapps,dataset/Microsoft-vscode-azurestaticwebapps,npm,Passed,Passed,Timeout,196.34
+Microsoft-vscode-chrome-debug-core,dataset/Microsoft-vscode-chrome-debug-core,npm,Passed,Passed,Passed,25.54
+Microsoft-vscode-cpptools,dataset/Microsoft-vscode-cpptools/Extension,yarn,Passed,Failed,Failed,79.73
+Microsoft-vscode-edge-devtools,dataset/Microsoft-vscode-edge-devtools,npm,Passed,Passed,Failed,51.96
+Microsoft-vscode-eslint,dataset/Microsoft-vscode-eslint,npm,Passed,Failed,Failed,8.85
+Microsoft-vscode-htmlhint,dataset/Microsoft-vscode-htmlhint/htmlhint,npm,Passed,Failed,No test script,5.06
+Microsoft-vscode-java-debug,dataset/Microsoft-vscode-java-debug,npm,Passed,Passed,Passed,98.88
+Microsoft-vscode-java-dependency,dataset/Microsoft-vscode-java-dependency,npm,Passed,Passed,Timeout,201.36
+Microsoft-vscode-java-pack,dataset/Microsoft-vscode-java-pack,npm,Passed,Passed,No test script,49.38
+Microsoft-vscode-java-test,dataset/Microsoft-vscode-java-test,npm,Passed,Passed,Timeout,191.81
+Microsoft-vscode-jshint,dataset/Microsoft-vscode-jshint,npm,Passed,Failed,No test script,2.23
+Microsoft-vscode-jupyter,dataset/Microsoft-vscode-jupyter,npm,Passed,Failed,No test script,55.39
+Microsoft-vscode-jupyter-cell-tags,dataset/Microsoft-vscode-jupyter-cell-tags,npm,Passed,Passed,Failed,12.33
+Microsoft-vscode-jupyter-slideshow,dataset/Microsoft-vscode-jupyter-slideshow,npm,Passed,Passed,Failed,11.32
+Microsoft-vscode-makefile-tools,dataset/Microsoft-vscode-makefile-tools,yarn,Passed,Passed,Failed,113.62
+Microsoft-vscode-maven,dataset/Microsoft-vscode-maven,npm,Passed,Passed,Timeout,189.46
+Microsoft-vscode-mssql,dataset/Microsoft-vscode-mssql,yarn,Passed,Passed,Passed,204.39
+Microsoft-vscode-notebook-renderers,dataset/Microsoft-vscode-notebook-renderers,npm,Passed,Timeout,No test script,203.37
+Microsoft-vscode-npm-scripts,dataset/Microsoft-vscode-npm-scripts,npm,Failed,Skipped,Skipped,1.33
+Microsoft-vscode-postgresql,dataset/Microsoft-vscode-postgresql,npm,Passed,Failed,No test script,31.1
+Microsoft-vscode-pull-request-github,dataset/Microsoft-vscode-pull-request-github,yarn,Passed,Failed,Failed,153.7
+Microsoft-vscode-pwa,dataset/Microsoft-vscode-pwa,npm,Passed,Passed,Partial,26.55
+Microsoft-vscode-python,dataset/Microsoft-vscode-python,npm,Passed,Passed,Partial,113.35
+Microsoft-vscode-spring-boot-dashboard,dataset/Microsoft-vscode-spring-boot-dashboard,npm,Passed,Passed,Timeout,189.49
+Microsoft-vscode-spring-initializr,dataset/Microsoft-vscode-spring-initializr,npm,Passed,Passed,Passed,79.81
+Microsoft-vscode-sublime-keybindings,dataset/Microsoft-vscode-sublime-keybindings,npm,Passed,Passed,Passed,100.06
+Microsoft-vscode-tslint,dataset/Microsoft-vscode-tslint,npm,Passed,No build command,No test script,2.24
+Microsoft-vscode-typescript-tslint-plugin,dataset/Microsoft-vscode-typescript-tslint-plugin,yarn,Failed,Skipped,Skipped,2.25
+NeverCL-vscode-java-run,dataset/NeverCL-vscode-java-run,npm,Passed,Failed,Passed,95.5
+NilsJPWerner-autoDocstring,dataset/NilsJPWerner-autoDocstring,npm,Passed,Passed,No test script,7.18
+Njanderson-resmon,dataset/Njanderson-resmon,npm,Passed,Passed,No test script,4.42
+PowerShell-vscode-powershell,dataset/PowerShell-vscode-powershell,npm,Failed,Skipped,Skipped,33.29
+REditorSupport-vscode-R,dataset/REditorSupport-vscode-R,npm,Passed,Passed,Passed,97.18
+RiFi2k-format-html-in-php,dataset/RiFi2k-format-html-in-php,npm,Passed,Passed,No test script,4.42
+Sertion-vscode-gitblame,dataset/Sertion-vscode-gitblame,npm,Passed,Passed,Passed,71.91
+Shopify-ruby-lsp,dataset/Shopify-ruby-lsp/vscode,yarn,Passed,Passed,Failed,155.18
+SimonSiefke-vscode-svg-preview,dataset/SimonSiefke-vscode-svg-preview,npm,Passed,Failed,No test script,30.29
+SonarSource-sonarlint-vscode,dataset/SonarSource-sonarlint-vscode,npm,Failed,Skipped,Skipped,6.67
+SudoKillMe-vscode-extensions-open-in-browser,dataset/SudoKillMe-vscode-extensions-open-in-browser,yarn,Failed,Skipped,Skipped,0.99
+TheColorRed-vscode-laravel-artisan,dataset/TheColorRed-vscode-laravel-artisan,npm,Passed,Passed,Failed,74.78
+TheRealSyler-vscode-sass-indented,dataset/TheRealSyler-vscode-sass-indented,yarn,Passed,Passed,Passed,26.2
+TobiahZ-unity-tools,dataset/TobiahZ-unity-tools,npm,Passed,Passed,Failed,78.28
+Tom-Bonnike-vscode-formatting-toggle,dataset/Tom-Bonnike-vscode-formatting-toggle,npm,Passed,Passed,No test script,4.22
+Tyriar-vscode-lorem-ipsum,dataset/Tyriar-vscode-lorem-ipsum,npm,Passed,No build command,Failed,7.48
+Tyriar-vscode-sort-lines,dataset/Tyriar-vscode-sort-lines,npm,Passed,Passed,Passed,80.79
+VSCodeVim-Vim,dataset/VSCodeVim-Vim,yarn,Passed,Passed,Failed,37.03
+Wscats-browser-preview,dataset/Wscats-browser-preview,yarn,Passed,Failed,Passed,96.52
+Wscats-compile-hero,dataset/Wscats-compile-hero,npm,Failed,Skipped,Skipped,15.09
+ZainChen-vscode-json,dataset/ZainChen-vscode-json,npm,Passed,Passed,No test script,7.02
+Zignd-HTML-CSS-Class-Completion,dataset/Zignd-HTML-CSS-Class-Completion,npm,Passed,Failed,Failed,14.7
+aaron-bond-better-comments,dataset/aaron-bond-better-comments,npm,Passed,Passed,No test script,6.63
+aeschli-vscode-css-formatter,dataset/aeschli-vscode-css-formatter,npm,Passed,Failed,Failed,13.57
+akamud-vscode-theme-onedark,dataset/akamud-vscode-theme-onedark,npm,Passed,No build command,No test script,0.37
+akamud-vscode-theme-onelight,dataset/akamud-vscode-theme-onelight,npm,Passed,No build command,No test script,0.38
+alefragnani-vscode-bookmarks,dataset/alefragnani-vscode-bookmarks,npm,Passed,Failed,No test script,7.84
+alefragnani-vscode-project-manager,dataset/alefragnani-vscode-project-manager,npm,Passed,Failed,Failed,9.88
+alexkrechik-VSCucumberAutoComplete,dataset/alexkrechik-VSCucumberAutoComplete,npm,Passed,Failed,Failed,18.61
+almenon-arepl-vscode,dataset/almenon-arepl-vscode,npm,Passed,Passed,Passed,68.45
+amir9480-vscode-laravel-extra-intellisense,dataset/amir9480-vscode-laravel-extra-intellisense,npm,Passed,Passed,Passed,9.45
+angular-vscode-ng-language-service,dataset/angular-vscode-ng-language-service,pnpm,Failed,Skipped,Skipped,0.37
+ansible-vscode-ansible,dataset/ansible-vscode-ansible,yarn,Passed,Passed,No test script,41.74
+astral-sh-ruff-vscode,dataset/astral-sh-ruff-vscode,npm,Passed,Passed,No test script,11.1
+atlassian-atlascode,dataset/atlassian-atlascode,yarn,Timeout,Skipped,Skipped,180.37
+austin------code-gnu-global,dataset/austin------code-gnu-global,npm,Passed,Passed,No test script,9.64
+aws-aws-toolkit-vscode,dataset/aws-aws-toolkit-vscode,npm,Passed,Failed,Failed,141.17
+azemoh-vscode-one-monokai,dataset/azemoh-vscode-one-monokai,npm,Passed,No build command,No test script,0.42
+azure-azure-dev,dataset/azure-azure-dev/ext/vscode,npm,Passed,Passed,Passed,91.44
+bash-lsp-bash-language-server,dataset/bash-lsp-bash-language-server,pnpm,Failed,Skipped,Skipped,0.37
+bmewburn-vscode-intelephense,dataset/bmewburn-vscode-intelephense,npm,Passed,Passed,No test script,10.77
+brapifra-vscode-phpserver,dataset/brapifra-vscode-phpserver,yarn,Passed,Passed,Passed,113.07
+bungcip-better-toml,dataset/bungcip-better-toml,npm,Passed,Failed,No test script,9.88
+burkeholland-simple-react-snippets,dataset/burkeholland-simple-react-snippets,npm,Passed,Passed,Passed,3.79
+castwide-vscode-solargraph,dataset/castwide-vscode-solargraph,npm,Passed,Passed,Passed,70.44
+certinia-debug-log-analyzer,dataset/certinia-debug-log-analyzer,pnpm,Failed,Skipped,Skipped,0.32
+chrmarti-vscode-regex,dataset/chrmarti-vscode-regex,yarn,Passed,Passed,No test script,2.52
+clangd-vscode-clangd,dataset/clangd-vscode-clangd,npm,Passed,Passed,Passed,98.99
+clinyong-vscode-css-modules,dataset/clinyong-vscode-css-modules,yarn,Passed,Passed,Passed,74.2
+codingyu-laravel-goto-view,dataset/codingyu-laravel-goto-view,npm,Failed,Skipped,Skipped,73.65
+codota-tabnine-vscode,dataset/codota-tabnine-vscode,yarn,Passed,Passed,Failed,167.75
+cs50-ddb50.vsix,dataset/cs50-ddb50.vsix,npm,Passed,Passed,Failed,10.42
+cs50-extension-uninstaller.vsix,dataset/cs50-extension-uninstaller.vsix,npm,Passed,Passed,Failed,11.78
+cs50-presentation-mode.vsix,dataset/cs50-presentation-mode.vsix,npm,Passed,Failed,Failed,9.36
+cschlosser-doxdocgen,dataset/cschlosser-doxdocgen,yarn,Passed,Passed,Passed,107.66
+cweijan-vscode-database-client,dataset/cweijan-vscode-database-client,npm,Passed,Failed,No test script,85.79
+danielpinto8zz6-c-cpp-compile-run,dataset/danielpinto8zz6-c-cpp-compile-run,npm,Passed,Passed,Failed,23.4
+deerawan-vscode-dash,dataset/deerawan-vscode-dash,npm,Passed,Passed,Passed,18.89
+denoland-vscode_deno,dataset/denoland-vscode_deno,npm,Passed,Passed,No test script,6.86
+dongli0x00-python-preview,dataset/dongli0x00-python-preview,yarn,Passed,Failed,Failed,10.77
+dotnet-interactive,dataset/dotnet-interactive/src/polyglot-notebooks-vscode,npm,Passed,Failed,Failed,35.36
+dotnet-vscode-csharp,dataset/dotnet-vscode-csharp,npm,Passed,Passed,Timeout,241.88
+dotnet-vscode-dotnet-pack,dataset/dotnet-vscode-dotnet-pack,npm,Passed,Passed,No test script,16.24
+dotnet-vscode-dotnet-runtime,dataset/dotnet-vscode-dotnet-runtime,yarn,Passed,No build command,No test script,22.84
+dsznajder-vscode-es7-javascript-react-snippets,dataset/dsznajder-vscode-es7-javascript-react-snippets,yarn,Passed,Passed,No test script,8.99
+dzhavat-bracket-pair-toggler,dataset/dzhavat-bracket-pair-toggler,npm,Passed,Passed,Passed,74.65
+ecmel-vscode-html-css,dataset/ecmel-vscode-html-css,npm,Passed,Passed,Passed,78.21
+editorconfig-editorconfig-vscode,dataset/editorconfig-editorconfig-vscode,npm,Passed,Passed,Passed,85.47
+espressif-vscode-esp-idf-extension,dataset/espressif-vscode-esp-idf-extension,yarn,Passed,Passed,Failed,95.96
+fabric8-analytics-fabric8-analytics-vscode-extension,dataset/fabric8-analytics-fabric8-analytics-vscode-extension,npm,Failed,Skipped,Skipped,8.36
+felipecaputo-git-project-manager,dataset/felipecaputo-git-project-manager,npm,Passed,Passed,Failed,84.77
+firefox-devtools-vscode-firefox-debug,dataset/firefox-devtools-vscode-firefox-debug,npm,Passed,Passed,Failed,22.5
+firsttris-vscode-jest-runner,dataset/firsttris-vscode-jest-runner,npm,Passed,Passed,Passed,14.91
+forcedotcom-salesforcedx-vscode,dataset/forcedotcom-salesforcedx-vscode,npm,Passed,Failed,Timeout,237.47
+forcedotcom-salesforcedx-vscode-slds,dataset/forcedotcom-salesforcedx-vscode-slds,npm,Passed,Failed,Failed,11.08
+formulahendry-vscode-auto-close-tag,dataset/formulahendry-vscode-auto-close-tag,npm,Passed,Passed,No test script,2.51
+formulahendry-vscode-auto-rename-tag,dataset/formulahendry-vscode-auto-rename-tag,npm,Passed,Passed,No test script,8.12
+formulahendry-vscode-code-runner,dataset/formulahendry-vscode-code-runner,npm,Passed,Passed,No test script,3.8
+formulahendry-vscode-docker-explorer,dataset/formulahendry-vscode-docker-explorer,npm,Passed,Failed,Failed,13.19
+formulahendry-vscode-mysql,dataset/formulahendry-vscode-mysql,npm,Passed,Passed,No test script,3.11
+formulahendry-vscode-terminal,dataset/formulahendry-vscode-terminal,npm,Passed,Failed,No test script,11.34
+foxundermoon-vs-shell-format,dataset/foxundermoon-vs-shell-format,yarn,Passed,Passed,Failed,11.68
+franneck94-vscode-c-cpp-runner,dataset/franneck94-vscode-c-cpp-runner,npm,Passed,Failed,No test script,23.4
+fwcd-vscode-kotlin,dataset/fwcd-vscode-kotlin,npm,Passed,Passed,No test script,6.58
+george-alisson-html-preview-vscode,dataset/george-alisson-html-preview-vscode,npm,Passed,Failed,Failed,20.93
+github-vscode-github-actions,dataset/github-vscode-github-actions,npm,Passed,Passed,Passed,76.35
+gitkraken-vscode-gitlens,dataset/gitkraken-vscode-gitlens,pnpm,Passed,Timeout,Passed,276.8
+gitpod-io-openvscode-server,dataset/gitpod-io-openvscode-server,npm,Passed,Failed,Passed,23.11
+glenn2223-vscode-live-sass-compiler,dataset/glenn2223-vscode-live-sass-compiler,npm,Passed,Passed,Passed,75.07
+glideapps-quicktype,dataset/glideapps-quicktype,npm,Passed,Passed,Failed,45.35
+glitchbl-laravel-create-view,dataset/glitchbl-laravel-create-view,yarn,Passed,Failed,Failed,6.9
+golang-vscode-go,dataset/golang-vscode-go/extension,npm,Passed,Passed,Failed,100.82
+graphql-graphiql,dataset/graphql-graphiql,yarn,Passed,Passed,Timeout,383.45
+hashicorp-vscode-terraform,dataset/hashicorp-vscode-terraform,npm,Failed,Skipped,Skipped,1.22
+hbenl-vscode-test-explorer,dataset/hbenl-vscode-test-explorer,npm,Passed,Passed,No test script,6.11
+hediet-vscode-drawio,dataset/hediet-vscode-drawio,yarn,Passed,Failed,No test script,34.94
+hellopao-view-in-browser,dataset/hellopao-view-in-browser,npm,Passed,Failed,No test script,12.7
+hoovercj-vscode-power-mode,dataset/hoovercj-vscode-power-mode,npm,Passed,Passed,Failed,76.31
+humy2833-FTP-Simple,dataset/humy2833-FTP-Simple,npm,Passed,No build command,No test script,2.79
+iCrawl-discord-vscode,dataset/iCrawl-discord-vscode,npm,Passed,Failed,No test script,8.72
+idahogurl-vs-code-prettier-eslint,dataset/idahogurl-vs-code-prettier-eslint,yarn,Failed,Skipped,Skipped,0.64
+ikappas-vscode-phpcs,dataset/ikappas-vscode-phpcs,npm,Passed,Failed,Passed,6.13
+infeng-vscode-react-typescript,dataset/infeng-vscode-react-typescript,npm,Passed,Failed,No test script,0.38
+infinity1207-angular2-switcher,dataset/infinity1207-angular2-switcher,npm,Failed,Skipped,Skipped,72.81
+ivalexa-vscode-angular2-files,dataset/ivalexa-vscode-angular2-files,npm,Passed,Passed,Failed,74.66
+janisdd-vscode-edit-csv,dataset/janisdd-vscode-edit-csv,npm,Passed,Passed,Passed,75.97
+jchannon-csharpextensions,dataset/jchannon-csharpextensions,npm,Passed,Failed,No test script,5.08
+jest-community-vscode-jest,dataset/jest-community-vscode-jest,yarn,Passed,Passed,Passed,47.04
+jmrog-vscode-nuget-package-manager,dataset/jmrog-vscode-nuget-package-manager,npm,Passed,Failed,Failed,84.11
+johnpapa-vscode-angular-snippets,dataset/johnpapa-vscode-angular-snippets,npm,Passed,No build command,No test script,2.08
+johnpapa-vscode-peacock,dataset/johnpapa-vscode-peacock,npm,Passed,Passed,Passed,187.49
+juanfranblanco-vscode-solidity,dataset/juanfranblanco-vscode-solidity,npm,Passed,Passed,Failed,11.53
+julia-vscode-julia-vscode,dataset/julia-vscode-julia-vscode,npm,Passed,Passed,Passed,84.99
+junstyle-vscode-php-cs-fixer,dataset/junstyle-vscode-php-cs-fixer,npm,Passed,Passed,No test script,4.2
+kamikillerto-vscode-colorize,dataset/kamikillerto-vscode-colorize,npm,Passed,Passed,Passed,81.55
+kasecato-vscode-docomment,dataset/kasecato-vscode-docomment,npm,Passed,Passed,No test script,6.59
+kasecato-vscode-intellij-idea-keybindings,dataset/kasecato-vscode-intellij-idea-keybindings,npm,Passed,Passed,No test script,8.09
+kbrose-vsc-python-indent,dataset/kbrose-vsc-python-indent,npm,Passed,Failed,Failed,4.69
+kisstkondoros-codemetrics,dataset/kisstkondoros-codemetrics,npm,Passed,Passed,No test script,4.4
+kisstkondoros-gutter-preview,dataset/kisstkondoros-gutter-preview,npm,Passed,Passed,No test script,4.95
+kleber-swf-vscode-unity-code-snippets,dataset/kleber-swf-vscode-unity-code-snippets,npm,Passed,Passed,Passed,82.52
+kokororin-vscode-phpfmt,dataset/kokororin-vscode-phpfmt,pnpm,Passed,Failed,Failed,13.85
+kondratyev-nv-vscode-python-test-adapter,dataset/kondratyev-nv-vscode-python-test-adapter,npm,Passed,Passed,Failed,91.91
+kreativjos-csharpextensions,dataset/kreativjos-csharpextensions,yarn,Passed,Passed,Failed,19.52
+leizongmin-vscode-node-module-intellisense,dataset/leizongmin-vscode-node-module-intellisense,npm,Passed,Failed,No test script,6.02
+lishu-vscode-svg2,dataset/lishu-vscode-svg2,npm,Failed,Skipped,Skipped,73.53
+liximomo-vscode-sftp,dataset/liximomo-vscode-sftp,yarn,Failed,Skipped,Skipped,100.34
+lostintangent-gitdoc,dataset/lostintangent-gitdoc,npm,Passed,Passed,No test script,5.37
+material-extensions-vscode-material-icon-theme,dataset/material-extensions-vscode-material-icon-theme,npm,Passed,Failed,Failed,26.15
+mattbierner-vscode-color-info,dataset/mattbierner-vscode-color-info,npm,Passed,Failed,No test script,6.17
+mgmcdermott-vscode-language-babel,dataset/mgmcdermott-vscode-language-babel,pnpm,Failed,Skipped,Skipped,0.32
+mhutchie-vscode-git-graph,dataset/mhutchie-vscode-git-graph,npm,Passed,Failed,Partial,52.66
+microsoft-playwright-vscode,dataset/microsoft-playwright-vscode,npm,Passed,Passed,Timeout,188.36
+microsoft-vscode-autopep8,dataset/microsoft-vscode-autopep8,npm,Passed,Passed,Failed,15.9
+microsoft-vscode-azure-account,dataset/microsoft-vscode-azure-account,npm,Passed,Passed,Passed,13.84
+microsoft-vscode-azurecontainerapps,dataset/microsoft-vscode-azurecontainerapps,npm,Passed,Passed,Timeout,202.06
+microsoft-vscode-azurestorage,dataset/microsoft-vscode-azurestorage,npm,Passed,Passed,Timeout,202.38
+microsoft-vscode-azurevirtualmachines,dataset/microsoft-vscode-azurevirtualmachines,npm,Passed,Passed,Timeout,196.3
+microsoft-vscode-black-formatter,dataset/microsoft-vscode-black-formatter,npm,Passed,Passed,No test script,9.9
+microsoft-vscode-cmake-tools,dataset/microsoft-vscode-cmake-tools,yarn,Passed,Passed,No test script,68.56
+microsoft-vscode-cosmosdb,dataset/microsoft-vscode-cosmosdb,npm,Passed,Passed,Timeout,221.61
+microsoft-vscode-docker,dataset/microsoft-vscode-docker,npm,Passed,Passed,Passed,153.75
+microsoft-vscode-flake8,dataset/microsoft-vscode-flake8,npm,Passed,Passed,Failed,16.33
+microsoft-vscode-gradle,dataset/microsoft-vscode-gradle/extension,npm,Passed,Failed,Failed,14.51
+microsoft-vscode-hexeditor,dataset/microsoft-vscode-hexeditor,npm,Passed,Passed,Passed,116.09
+microsoft-vscode-isort,dataset/microsoft-vscode-isort,npm,Passed,Passed,No test script,9.79
+microsoft-vscode-livepreview,dataset/microsoft-vscode-livepreview,yarn,Passed,Passed,Passed,121.67
+microsoft-vscode-lombok,dataset/microsoft-vscode-lombok,npm,Passed,Passed,Timeout,191.88
+microsoft-vscode-mono-debug,dataset/microsoft-vscode-mono-debug,npm,Passed,Failed,Failed,11.35
+microsoft-vscode-pylint,dataset/microsoft-vscode-pylint,npm,Passed,Passed,No test script,10.9
+microsoft-vscode-python-debugger,dataset/microsoft-vscode-python-debugger,npm,Passed,Passed,Timeout,196.49
+microsoft-vscode-react-native,dataset/microsoft-vscode-react-native,npm,Passed,Passed,Passed,166.74
+microsoft-vscode-serial-monitor,dataset/microsoft-vscode-serial-monitor,npm,Passed,Passed,No test script,5.46
+microsoft-vscode-test-adapter-converter,dataset/microsoft-vscode-test-adapter-converter,yarn,Passed,Passed,Passed,8.31
+mihai-vlc-path-autocomplete,dataset/mihai-vlc-path-autocomplete,npm,Passed,Passed,No test script,12.45
+mike7515-code-beautifier,dataset/mike7515-code-beautifier,npm,Failed,Skipped,Skipped,80.36
+mintlify-vscode-docs,dataset/mintlify-vscode-docs,npm,Passed,No build command,Timeout,180.65
+misogi-vscode-ruby-rubocop,dataset/misogi-vscode-ruby-rubocop,yarn,Passed,Passed,Passed,103.92
+mitaki28-vscode-clang,dataset/mitaki28-vscode-clang,npm,Passed,Passed,Passed,100.78
+mjbvz-vscode-markdown-checkboxes,dataset/mjbvz-vscode-markdown-checkboxes,npm,Passed,Passed,No test script,8.03
+mjbvz-vscode-markdown-emoji,dataset/mjbvz-vscode-markdown-emoji,npm,Passed,Passed,No test script,6.61
+mjbvz-vscode-markdown-mermaid,dataset/mjbvz-vscode-markdown-mermaid,npm,Passed,Passed,No test script,163.57
+mohd-akram-vscode-html-format,dataset/mohd-akram-vscode-html-format,npm,Passed,Passed,Passed,73.56
+mongodb-js-vscode,dataset/mongodb-js-vscode,npm,Passed,Failed,Failed,59.82
+mrcrowl-vscode-easy-less,dataset/mrcrowl-vscode-easy-less,yarn,Passed,Passed,No test script,17.38
+mrmlnc-vscode-scss,dataset/mrmlnc-vscode-scss,npm,Passed,Passed,Passed,22.15
+ms-iot-vscode-ros,dataset/ms-iot-vscode-ros,npm,Passed,Failed,Failed,314.41
+mshr-h-vscode-verilog-hdl-support,dataset/mshr-h-vscode-verilog-hdl-support,npm,Passed,Passed,Passed,45.21
+mtxr-vscode-sqltools,dataset/mtxr-vscode-sqltools,yarn,Passed,Failed,Failed,56.73
+naoray-laravel-goto-components,dataset/naoray-laravel-goto-components,npm,Passed,Failed,Passed,106.2
+negokaz-vscode-live-server-preview,dataset/negokaz-vscode-live-server-preview,npm,Passed,Failed,Failed,12.38
+neild3r-vscode-php-docblocker,dataset/neild3r-vscode-php-docblocker,npm,Passed,Failed,Passed,104.16
+njqdev-vscode-python-typehint,dataset/njqdev-vscode-python-typehint,npm,Passed,Passed,Passed,81.85
+nrwl-nx-console,dataset/nrwl-nx-console,yarn,Passed,Passed,No test script,59.97
+oderwat-vscode-indent-rainbow,dataset/oderwat-vscode-indent-rainbow,npm,Passed,Passed,Failed,13.81
+onecentlin-laravel-blade-snippets-vscode,dataset/onecentlin-laravel-blade-snippets-vscode,npm,Passed,Failed,No test script,14.79
+oracle-javavscode,dataset/oracle-javavscode/vscode,npm,Passed,Passed,Timeout,189.45
+peakchen90-vscode-open-in-default-browser,dataset/peakchen90-vscode-open-in-default-browser,yarn,Failed,Skipped,Skipped,15.06
+pmneo-ts-importer,dataset/pmneo-ts-importer,npm,Passed,Failed,No test script,9.59
+pranaygp-vscode-css-peek,dataset/pranaygp-vscode-css-peek,yarn,Passed,Failed,Failed,9.58
+prettier-prettier-vscode,dataset/prettier-prettier-vscode,yarn,Passed,Passed,Passed,234.07
+prisma-language-tools,dataset/prisma-language-tools,npm,Passed,Failed,Failed,20.14
+qjebbs-vscode-plantuml,dataset/qjebbs-vscode-plantuml,npm,Passed,Passed,No test script,5.88
+qwtel-sqlite-viewer-vscode,dataset/qwtel-sqlite-viewer-vscode,npm,Passed,Failed,No test script,9.34
+redhat-developer-vscode-commons,dataset/redhat-developer-vscode-commons,npm,Passed,Failed,Failed,16.13
+redhat-developer-vscode-java,dataset/redhat-developer-vscode-java,npm,Passed,Passed,Partial,147.34
+redhat-developer-vscode-xml,dataset/redhat-developer-vscode-xml,npm,Passed,Passed,Failed,18.61
+redhat-developer-vscode-yaml,dataset/redhat-developer-vscode-yaml,yarn,Passed,Passed,Failed,57.66
+ritwickdey-vscode-live-sass-compiler,dataset/ritwickdey-vscode-live-sass-compiler,npm,Failed,Skipped,Skipped,4.49
+ritwickdey-vscode-live-server,dataset/ritwickdey-vscode-live-server,npm,Failed,Skipped,Skipped,0.72
+rubyide-vscode-ruby,dataset/rubyide-vscode-ruby,yarn,Passed,Failed,Partial,53.9
+rust-lang-vscode-rust,dataset/rust-lang-vscode-rust,npm,Passed,Passed,Failed,129.86
+ryu1kn-vscode-partial-diff,dataset/ryu1kn-vscode-partial-diff,yarn,Passed,Failed,Passed,13.06
+serayuzgur-crates,dataset/serayuzgur-crates,npm,Passed,Passed,No test script,3.87
+shanalikhan-code-settings-sync,dataset/shanalikhan-code-settings-sync,npm,Passed,Failed,Failed,48.42
+shardulm94-vscode-trailingspaces,dataset/shardulm94-vscode-trailingspaces,npm,Passed,Passed,Timeout,187.08
+shd101wyy-vscode-markdown-preview-enhanced,dataset/shd101wyy-vscode-markdown-preview-enhanced,yarn,Passed,Passed,Failed,63.46
+shufo-vscode-blade-formatter,dataset/shufo-vscode-blade-formatter,yarn,Passed,Failed,Failed,47.67
+sibiraj-s-vscode-scss-formatter,dataset/sibiraj-s-vscode-scss-formatter,npm,Passed,Passed,Failed,15.23
+skyran1278-js-jsx-snippets,dataset/skyran1278-js-jsx-snippets,npm,Passed,Passed,Passed,93.93
+sleistner-vscode-fileutils,dataset/sleistner-vscode-fileutils,npm,Passed,Passed,Passed,114.8
+soates-Auto-Import,dataset/soates-Auto-Import,npm,Passed,Failed,Failed,81.95
+sql-formatter-org-sql-formatter,dataset/sql-formatter-org-sql-formatter,yarn,Passed,Passed,Passed,62.02
+stef-levesque-vscode-shader,dataset/stef-levesque-vscode-shader,npm,Passed,Passed,No test script,6.7
+streetsidesoftware-vscode-spell-checker,dataset/streetsidesoftware-vscode-spell-checker,npm,Passed,Passed,Passed,120.23
+stringham-move-ts,dataset/stringham-move-ts,npm,Passed,Failed,Failed,108.85
+styled-components-vscode-styled-components,dataset/styled-components-vscode-styled-components,npm,Passed,Passed,Failed,93.08
+stylelint-vscode-stylelint,dataset/stylelint-vscode-stylelint,npm,Passed,Passed,Passed,34.34
+sveltejs-language-tools,dataset/sveltejs-language-tools,pnpm,Passed,Passed,Failed,19.39
+tailwindlabs-tailwindcss-intellisense,dataset/tailwindlabs-tailwindcss-intellisense,pnpm,Passed,No build command,No test script,9.49
+tal7aouy-theme,dataset/tal7aouy-theme,yarn,Passed,Passed,No test script,15.18
+tamasfe-taplo,dataset/tamasfe-taplo/editors/vscode,yarn,Passed,Passed,No test script,19.15
+tht13-Python-vscode,dataset/tht13-Python-vscode,npm,Passed,Failed,No test script,15.48
+tht13-html-preview-vscode,dataset/tht13-html-preview-vscode,npm,Passed,Failed,Failed,25.42
+tonybaloney-vscode-pets,dataset/tonybaloney-vscode-pets,npm,Passed,Passed,Failed,51.29
+twxs-vs.language.cmake,dataset/twxs-vs.language.cmake,npm,Passed,Failed,No test script,4.77
+usernamehw-vscode-error-lens,dataset/usernamehw-vscode-error-lens,npm,Passed,Passed,No test script,8.89
+vadimcn-codelldb,dataset/vadimcn-codelldb,npm,Passed,No build command,No test script,4.3
+vincaslt-vscode-highlight-matching-tag,dataset/vincaslt-vscode-highlight-matching-tag,yarn,Passed,Passed,Passed,98.89
+vscode-django-vscode-django,dataset/vscode-django-vscode-django,npm,Passed,Passed,Failed,26.01
+vscode-icons-vscode-icons,dataset/vscode-icons-vscode-icons,npm,Passed,Passed,Failed,24.07
+vscode-kubernetes-tools-vscode-kubernetes-tools,dataset/vscode-kubernetes-tools-vscode-kubernetes-tools,npm,Passed,Passed,Passed,63.48
+vscode-shellcheck-vscode-shellcheck,dataset/vscode-shellcheck-vscode-shellcheck,npm,Passed,Passed,Partial,105.29
+vuejs-language-tools,dataset/vuejs-language-tools,pnpm,Passed,Failed,Failed,77.65
+vuejs-vetur,dataset/vuejs-vetur,yarn,Passed,Failed,Failed,36.49
+vysker-vscode-php-formatter,dataset/vysker-vscode-php-formatter,npm,Passed,Failed,No test script,13.71
+wakatime-vscode-wakatime,dataset/wakatime-vscode-wakatime,npm,Passed,Passed,Failed,15.32
+wesbos-cobalt2-vscode,dataset/wesbos-cobalt2-vscode,npm,Failed,Skipped,Skipped,0.37
+whenSunSet-vscode-chatgpt,dataset/whenSunSet-vscode-chatgpt,yarn,Passed,Passed,Failed,13.48
+whizkydee-vscode-palenight-theme,dataset/whizkydee-vscode-palenight-theme,npm,Passed,No build command,No test script,6.0
+wijmo-gc-excelviewer,dataset/wijmo-gc-excelviewer,npm,Passed,Passed,No test script,6.88
+withastro-language-tools,dataset/withastro-language-tools,pnpm,Passed,Passed,Failed,46.02
+wix-import-cost,dataset/wix-import-cost,npm,Timeout,Skipped,Skipped,2120.62
+wmaurer-vscode-change-case,dataset/wmaurer-vscode-change-case,npm,Timeout,Skipped,Skipped,180.02
+xaverh-vscode-clang-format-provider,dataset/xaverh-vscode-clang-format-provider,npm,Failed,Skipped,Skipped,110.92
+xdebug-vscode-php-debug,dataset/xdebug-vscode-php-debug,npm,Failed,Skipped,Skipped,101.51
+yandeu-five-server-vscode,dataset/yandeu-five-server-vscode,npm,Failed,Skipped,Skipped,0.53
+yoavbls-pretty-ts-errors,dataset/yoavbls-pretty-ts-errors,npm,Failed,Skipped,Skipped,111.04
+yzhang-gh-vscode-markdown,dataset/yzhang-gh-vscode-markdown,npm,Timeout,Skipped,Skipped,180.03
+zabel-xyz-local-history,dataset/zabel-xyz-local-history,npm,Timeout,Skipped,Skipped,180.01
+zobo-vscode-php-intellisense,dataset/zobo-vscode-php-intellisense,npm,Failed,Skipped,Skipped,101.17
+zxh0-vscode-proto3,dataset/zxh0-vscode-proto3,npm,Failed,Skipped,Skipped,100.77
