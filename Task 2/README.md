@@ -2,7 +2,7 @@
 
 ## Task 2 – Identification of Runnable Repositories
 
-The provided dataset contained 430 repositories, of which 307 met the minimum requirement of containing at least 5% TypeScript-related files.
+The provided dataset contained 430 repositories, of which 307 met the minimum requirement of containing at least 5% TypeScript-related files. This can be seen in typescript_repos.txt (in Extra).
 
 A Python program was developed to automate dependency installation, building, and execution of these repositories using npm, Yarn, and pnpm.
 
