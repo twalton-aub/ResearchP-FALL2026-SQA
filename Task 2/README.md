@@ -8,4 +8,4 @@ A Python program was developed to automate dependency installation, building, an
 
 The list of successfully executed repositories is available in RUNNABLE.md.
 
-The detailed results, including unsuccessful and partial executions, are available in repository_results_v2.csv.
+The detailed results, including unsuccessful and partial executions, are available in repository_results.csv (in Extra).
