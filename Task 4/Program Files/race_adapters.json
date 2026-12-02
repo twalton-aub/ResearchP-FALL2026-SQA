@@ -1,0 +1,14 @@
+{
+    "/home/twalton/Comp6710/Research/dataset/Microsoft-azuredatastudio/extensions/mssql/src/util/dataCache.ts": {
+        "adapter": "race_adapters/dataCache.ts"
+    },
+    "/home/twalton/Comp6710/Research/dataset/misogi-vscode-ruby-rubocop/src/taskQueue.ts": {
+        "adapter": "race_adapters/taskQueue.ts"
+    },
+    "/home/twalton/Comp6710/Research/dataset/Microsoft-azuredatastudio/src/vs/base/common/async.ts": {
+        "adapter": "race_adapters/asyncQueue.ts"
+    },
+    "/home/twalton/Comp6710/Research/dataset/gitpod-io-openvscode-server/src/vs/base/common/async.ts": {
+        "adapter": "race_adapters/openVSCodeQueue.ts"
+    }
+}
