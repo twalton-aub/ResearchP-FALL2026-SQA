@@ -2,4 +2,4 @@
 Author: Trequan Walton
 
 ## Acknowledgment: 
-The author would like to acknowledge the use of Google searching (general search use/built in Gemini) a AI-powered hybrid search engine developed by Google and Chat-GPT a multimodal AI assistant developed by OpenAI in the preparation of this assignment. The tools were generally used in the following way(s) in this assignment: researching Typescript (don't have any much experience with it and the class doesn't teach it), brainstorming how to go about implementing the tasks, error troubleshooting, and other minor things like packages/functions research.
+The author would like to acknowledge the use of Google searching (general search use/built in Gemini) a AI-powered hybrid search engine developed by Google and Chat-GPT a multimodal AI assistant developed by OpenAI in the preparation of this assignment. The tools were generally used in the following way(s) in this assignment: researching Typescript (don't have any much experience with it and the class doesn't teach it), brainstorming how to go about implementing the tasks, troubleshooting errors, and other minor things like relevant packages and functions.
