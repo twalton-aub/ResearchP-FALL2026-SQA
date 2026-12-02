@@ -58,6 +58,8 @@ To execute the race condition testing program for all executable repositories:
 
 The main program automatically performs candidate discovery, executes the existing testing adapters, executes the automatically discovered compatible tests, and generates the CSV files.
 
+The testing program may utilize dependencies from the original repositories. Having the repositories prepared (downloaded) as part of Task 2 is recommended for reproducing the testing results. Implementations with missing dependencies are recorded as skipped.
+
 ## Results
 The generated testing results are provided in task4_results_v2.csv using the following format:
 
