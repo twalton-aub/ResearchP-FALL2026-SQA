@@ -63,9 +63,9 @@ For functions containing multiple parameters, the test case entry is repeated fo
 
 An additional CSV file, task3_skipped_v2.csv, contains the files that could not be tested and the reasons for skipping them.
 
-(Further development is needed to improve testing coverage and support a wider range of TypeScript functions. Due to time constraints, further enhancements were not implemented.)
-
 ## Limitations
 Some functions could not be tested due to unsupported parameter or return types, external dependencies, instance state, asynchronous execution, or other incompatible operations.
 
 The current methodology primarily tests return type consistency and execution errors. Failed test cases represent potential defects that may require further investigation, while passed test cases do not necessarily indicate that a function is free of defects.
+
+(Further development is needed to improve testing coverage and support a wider range of TypeScript functions. Due to time constraints, further enhancements were not implemented.)
